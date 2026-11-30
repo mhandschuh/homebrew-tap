@@ -1,6 +1,6 @@
 cask "vesta" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.6.0"
+  sha256 "bb1d070bb144b26113e14bba1c8587c72ca062deb484bbe12e1521448b41386a"
 
   url "https://github.com/mhandschuh/vesta-release/releases/download/v#{version}/Vesta-#{version}.zip"
   name "Vesta"
