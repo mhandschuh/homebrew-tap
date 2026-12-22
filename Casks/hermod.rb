@@ -1,6 +1,6 @@
 cask "hermod" do
-  version "0.1.0"
-  sha256 "e77b2912cf61b0a02a01583ab3ccd24c4dee3e91d4898a87c9045688025fcb6a"
+  version "0.2.0"
+  sha256 "b6cab8dde7c22ee454610ca137db76f82c570af1bfecf3a1543a2d7351faa423"
 
   url "https://github.com/mhandschuh/hermod-release/releases/download/v#{version}/Hermod-#{version}.zip"
   name "Hermod"
