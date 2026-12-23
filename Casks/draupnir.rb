@@ -1,6 +1,6 @@
 cask "draupnir" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "ab2b9fbf9dc0374105e4240e0afa979543e198faad96f14bb88c16f2e09e4b4a"
 
   url "https://github.com/mhandschuh/draupnir-release/releases/download/v#{version}/Draupnir-#{version}.zip"
   name "Draupnir"
