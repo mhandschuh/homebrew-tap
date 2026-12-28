@@ -1,6 +1,6 @@
 cask "brokkr" do
-  version "0.6.0"
-  sha256 "1d43f6f08144c3123fa14756f64beb14719c377e63344333b86e32155aca1deb"
+  version "0.7.0"
+  sha256 "06889142f14049dfbe3b991fda683ac0cb3fc14521fa7f699842e0ce190f2a05"
 
   url "https://github.com/mhandschuh/brokkr-release/releases/download/v#{version}/Brokkr-#{version}.zip"
   name "Brokkr"
