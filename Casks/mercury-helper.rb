@@ -1,6 +1,6 @@
 cask "mercury-helper" do
-  version "0.2.0"
-  sha256 "051ba331e04fe569e65035b220d2eeffcba3b496d6e3ad41787c4176ef7c5607"
+  version "0.2.1"
+  sha256 "4abd298d2d6f28b2b452ee2751af687d0d4c8bf57ecbfcd77d44fbf365616194"
 
   url "https://github.com/mhandschuh/mercury-helper-release/releases/download/v#{version}/mercury-helper-#{version}.zip"
   name "Mercury Helper"
